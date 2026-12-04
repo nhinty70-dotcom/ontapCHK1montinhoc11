@@ -1,0 +1,6 @@
+{
+  "name": "Chinh Phục Tin Học 11 – Vững Kiến Thức, Tự Tin Về Đích",
+  "description": "Ứng dụng ôn tập trắc nghiệm, luyện tập tự luận và kiểm tra thử môn Tin học 11 cuối học kì I theo bộ sách Kết nối tri thức với cuộc sống.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
